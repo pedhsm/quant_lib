@@ -1,7 +1,0 @@
-*.ipynb
-.venv/
-*.pyc
-*.csv
-venv/
-.env
-.vscode/
